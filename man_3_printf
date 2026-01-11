@@ -1,4 +1,4 @@
-.TH _PRINTF 3 "January 2026" "Holberton School" "_printf Manual"
+.TH _PRINTF 3 "" "Holberton School" "_printf Manual"
 
 .SH NAME
 _printf \- produces output according to a format
@@ -27,4 +27,4 @@ If an error occurs, -1 is returned.
 .B _printf("Number: %d\\n", 42);
 
 .SH AUTHOR
-Hacizade Atakhan
+Written by Hacizade Atakhan.
