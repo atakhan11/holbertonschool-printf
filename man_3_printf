@@ -1,0 +1,32 @@
+.TH _printf 3 "22 July 2024" "1" "man page for _printf"
+.SH NAME
+.B _printf
+\- Updated version of printf
+.SH SYNOPSIS
+.B #include "main.h"
+.SH DESCRIPTION
+The \fB_printf()\fP function creates output based on a format you provide. It sends the output to \fIstdout\fP, which is the standard output stream (usually your screen).
+.SH USAGE
+To use this function, make sure to include the \fBmain.h\fP header file in your code. The function supports the following format specifiers:
+.RS 4
+.TP
+.B %s
+Prints strings
+.TP
+.B %c
+Prints characters
+.TP
+.B %i
+Prints integers (whole numbers)
+.TP
+.B %d
+Prints integers (whole numbers)
+.RE
+.SH "SEE ALSO"
+.B printf(1)
+.SH BUGS
+No known bugs.
+.SH AUTHORS
+Sadat Nazarli
+Cavid Agazade
+
